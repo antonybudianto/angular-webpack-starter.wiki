@@ -1,0 +1,33 @@
+### Angular CLI ?
+I'd recommend trying https://github.com/angular/angular-cli too, the most important thing is you understand the tooling, and how to update the config.
+
+### Clone or download the starter?
+Simple. 
+**Clone** is only for collaborators since they need `.git` history, or you need specific branch.
+**Download** is for general purpose use.
+
+Download from [releases](https://github.com/antonybudianto/angular-webpack-starter/releases) page is highly recommended.
+
+### Is it production ready?
+The starter is ready for production bundling using AoT compilation, Webpack 2, and Lazy loading support
+
+###  Adding global CSS/JS packages
+- You can import them in `src/app/vendor.ts`
+```ts
+
+// Pre-included sample
+import 'bootstrap/dist/css/bootstrap.css';
+import 'font-awesome/css/font-awesome.css';
+import 'jquery';
+import 'bootstrap/dist/js/bootstrap';
+```
+
+### Adding modular JS package like lodash, etc from npm
+- Just do `npm install --save <package-name>`
+- Install the typing with `npm install -D @types/<package-name>`
+- Then just import the package in your TypeScript file
+
+    ```ts
+    // Example
+    import { filter } from 'lodash';
+    ```
