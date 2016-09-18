@@ -1,5 +1,5 @@
 ### Angular CLI ?
-I'd recommend trying https://github.com/angular/angular-cli too, the most important thing is you understand the tooling, and how to update the config.
+I'd recommend you to try [Angular CLI](https://github.com/angular/angular-cli) too, the most important thing is you understand the tooling, and how to update the config. This starter is made to be compatible for Angular CLI.
 
 ### Clone or download the starter?
 Simple. 
@@ -15,7 +15,7 @@ The starter is ready for production bundling using AoT compilation, Webpack 2, a
 - You can import them in `src/app/vendor.ts`
 ```ts
 
-// Pre-included sample
+// Pre-included example
 import 'bootstrap/dist/css/bootstrap.css';
 import 'font-awesome/css/font-awesome.css';
 import 'jquery';
