@@ -2,6 +2,7 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
+- I'm open for collaborators, contact me via email (antonybudianto@gmail.com)
 - First Alpha can be tried now!
 
 
