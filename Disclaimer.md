@@ -4,6 +4,9 @@
 - I don't support non-starter issues. Please post them to www.stackoverflow.com
 - I don't accept direct email support. Please post them to [GitHub Issues](https://github.com/antonybudianto/angular-webpack-starter/issues)
 
-Thank you for reading.
+
+I made these because I had a bad taste on previous open-source project so this time I want to make it clear.
+
+Thank you for reading and understanding.
 
 -- Antony
