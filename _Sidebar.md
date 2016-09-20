@@ -1,1 +1,1 @@
-:star: Support this starter by giving stars, share to your friends, or contributing
+:star: Support this starter by giving stars, sharing to your friends, or contributing
