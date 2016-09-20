@@ -1,6 +1,8 @@
 # Support
 - I will maintain the starter on my free time (mostly on weekends)
 - I don't offer full support here since it's free after all. Please consider to contribute or just fork the starter
+- I don't support non-starter issues. Please post it to www.stackoverflow.com
+- I don't accept direct email support. Please post them to [GitHub Issues](https://github.com/antonybudianto/angular-webpack-starter/issues)
 
 Thank you for reading.
 
