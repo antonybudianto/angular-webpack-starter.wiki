@@ -1,3 +1,10 @@
+## Submitting Issues
+* We **only** process starter bugs and features, for problem/question please ask on [StackOverflow](https://stackoverflow.com)
+* We won't process issues if not **following given template**, unless it's a feature proposal
+* You can see the guidelines in the issue message body when creating it
+
+> "A problem well **stated** is a problem well **solved**. - Charles F. Kettering"
+
 ## Submitting Pull Requests
 It's very welcomed for you to contribute to this starter by sending a pull request, and
 to make sure the process run smoothly, I'd like you to follow these guidelines:
@@ -14,8 +21,3 @@ to make sure the process run smoothly, I'd like you to follow these guidelines:
 ### New features
 * Please file an issue **first** to discuss it. If it's accepted, then you can continue to work on the pull request
 * Always include the unit test
-
-## Submitting Issues
-* We **only** process starter bugs and features, for problem/question please ask on [StackOverflow](https://stackoverflow.com)
-* We won't process issues if not **following given template**, unless it's a feature proposal
-* You can see the guidelines in the issue message body when creating it
