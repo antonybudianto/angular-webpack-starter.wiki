@@ -14,10 +14,12 @@ The starter supports Continuous integration and delivery pipeline by:
    ```bash
    npm install --production
    ``` 
+
 3. Run test
    ```bash
    npm test
    ```   
+
 4. Finally run the build tasks
    ```bash
    npm run build
