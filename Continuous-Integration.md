@@ -24,9 +24,9 @@ The starter supports Continuous integration and delivery pipeline by:
    ```bash
    npm run build
    ```
-   It will run unit tests and if all passed, it will create the `report` folder and the artifact
+   It will create the `coverage` folder and the artifact
 
-5. Now you can get the artifact in `build` folder and process it further (scan, delivery, deploy and etc.)
+5. Now you can get the artifact in `dist` folder and process it further (scan, delivery, deploy and etc.)
 
 
 > - You don't need `--production` when `NODE_ENV` set to `production`
