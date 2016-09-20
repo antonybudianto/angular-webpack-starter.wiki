@@ -14,14 +14,17 @@ The starter supports Continuous integration and delivery pipeline by:
    ```bash
    npm install --production
    ``` 
-
-3. Finally run the build tasks
+3. Run test
+   ```bash
+   npm test
+   ```
+4. Finally run the build tasks
    ```bash
    npm run build
    ```
    It will run unit tests and if all passed, it will create the `report` folder and the artifact
 
-4. Now you can get the artifact in `build` folder and process it further (scan, delivery, deploy and etc.)
+5. Now you can get the artifact in `build` folder and process it further (scan, delivery, deploy and etc.)
 
 
 > - You don't need `--production` when `NODE_ENV` set to `production`
