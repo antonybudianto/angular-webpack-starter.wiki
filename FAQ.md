@@ -9,7 +9,7 @@ Simple.
 Download from [releases](https://github.com/antonybudianto/angular-webpack-starter/releases) page is highly recommended.
 
 ### Is it production ready?
-The starter is ready for production bundling using AoT compilation, Webpack 2, and Lazy loading support
+The starter is ready for production bundling using AoT compilation, Lazy-loading, and Tree-shaking support
 
 ###  Adding global CSS/JS packages
 - You can import them in `src/app/vendor.ts`
@@ -31,3 +31,10 @@ import 'bootstrap/dist/js/bootstrap';
     // Example
     import { filter } from 'lodash';
     ```
+
+
+### Any files that I can delete from the starter?
+Yes, you can remove these since it's only used for starter CI:
+- .env.travis
+- .travis.yml
+- appveyor.yml
