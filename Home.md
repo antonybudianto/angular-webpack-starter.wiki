@@ -3,7 +3,7 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 
 ## News
 - I'm open for collaborators, contact me via email (antonybudianto@gmail.com) if interested
-- First Alpha can be tried now!
+- First Beta can be tried now!
 
 
 ## Angular 2 Information
