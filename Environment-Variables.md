@@ -21,6 +21,5 @@ It works by reading your `.env` located at project root and send it to `process.
 
 ### ⚠️ Warning
 - Since this is **client-side** environment variables, **DON'T STORE** SENSITIVE INFORMATION like your api tokens, secret keys, or other variables that should be kept secret on **server-side**
-
 ____
 > - The whole Environment Variable is also optional, you can just ignore to create `.env`
