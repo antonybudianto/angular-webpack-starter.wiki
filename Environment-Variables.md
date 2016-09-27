@@ -17,7 +17,7 @@ It works by reading your `.env` located at project root and send it to `process.
 
 ### ℹ️ Getting started
 1. **Create** `.env` file or **Copy** one from `.env.example`
-2. Access the variable from `process.env.<YOUR_VAR>`
+2. Access the variable from `process.env.<YOUR_VAR>` on your node or app code
 
 ### ⚠️ Warning
 - Since this is **client-side** environment variables, **DON'T STORE** SENSITIVE INFORMATION like your api tokens, secret keys, or other variables that should be kept secret on **server-side**
