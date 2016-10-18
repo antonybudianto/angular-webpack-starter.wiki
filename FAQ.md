@@ -7,7 +7,6 @@ For those who like to getting started easily without configuring, then CLI is fo
 
 For those who like to craft-your-own, customize, and such, starter is for you.
 
-Finally, no black-boxed configuration, you can fully customize it.
 
 ### Clone or download the starter?
 Simple. 
