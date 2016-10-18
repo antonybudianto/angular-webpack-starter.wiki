@@ -1,5 +1,13 @@
 ### Angular CLI ?
-I'd recommend you to try [Angular CLI](https://github.com/angular/angular-cli) too, the most important thing is you understand the tooling, and how to update the config. This starter is made to be compatible for Angular CLI.
+I'd recommend you to try [Angular CLI](https://github.com/angular/angular-cli) too. I made the starter with similar structure to ease migration.
+
+This starter is not created to compete with official CLI.
+
+For those who like to getting started easily without configuring, then CLI is for you. 
+
+For those who like to craft-your-own, customize, and such, starter is for you.
+
+Finally, no black-boxed configuration, you can fully customize it.
 
 ### Clone or download the starter?
 Simple. 
