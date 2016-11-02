@@ -19,6 +19,8 @@ import 'jquery';
 import 'bootstrap/dist/js/bootstrap';
 ```
 
+- Consider running `npm run build:dll` to refresh [DLL](https://robertknight.github.io/posts/webpack-dll-plugins/) package
+
 ### Adding modular JS package like lodash, etc from npm
 - Just do `npm install --save <package-name>`
 - Install the typing with `npm install -D @types/<package-name>`
