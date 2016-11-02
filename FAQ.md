@@ -9,7 +9,7 @@ Download from [releases](https://github.com/antonybudianto/angular-webpack-start
 The starter is ready for production bundling using AoT compilation, Lazy-loading, and Tree-shaking support
 
 ###  Adding global CSS/JS packages
-- You can import them in `src/app/vendor.ts`
+- You can import them in `src/vendor.ts` and `src/vendor-style.ts` for CSS
 ```ts
 
 // Pre-included example
