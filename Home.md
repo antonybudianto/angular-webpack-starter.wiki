@@ -22,6 +22,7 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 |**@angular/router**| [![npm version](https://badge.fury.io/js/%40angular%2Frouter.svg)](https://badge.fury.io/js/%40angular%2Frouter) |
 |**@angular/upgrade**| [![npm version](https://badge.fury.io/js/%40angular%2Fupgrade.svg)](https://badge.fury.io/js/%40angular%2Fupgrade) |
 |**@angular/tsc-wrapped**| [![npm version](https://badge.fury.io/js/%40angular%2Ftsc-wrapped.svg)](https://badge.fury.io/js/%40angular%2Ftsc-wrapped) |
+|**@ngtools/webpack**| [![npm version](https://badge.fury.io/js/%40ngtools%2Fwebpack.svg)](https://badge.fury.io/js/%40ngtools%2Fwebpack) |
 
 [Angular Weekly Meeting Docs](http://g.co/ng/weekly-notes)
 
