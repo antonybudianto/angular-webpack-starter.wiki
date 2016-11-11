@@ -20,12 +20,9 @@ It also supports CI/CD pipeline by installing dependencies only needed during te
 ###  Adding global CSS/JS packages
 - You can import them in `src/vendor.ts` and `src/vendor-style.ts` for CSS
 ```ts
-
 // Pre-included example
 import 'bootstrap/dist/css/bootstrap.css';
 import 'font-awesome/css/font-awesome.css';
-import 'jquery';
-import 'bootstrap/dist/js/bootstrap';
 ```
 
 - Consider running `npm run build:dll` to refresh [DLL](https://robertknight.github.io/posts/webpack-dll-plugins/) package
