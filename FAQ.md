@@ -1,3 +1,10 @@
+# Angular CLI ?
+This starter is not created to compete with official CLI and I recommend you to try [Angular CLI](https://github.com/angular/angular-cli). I made the starter with similar structure to ease migration.
+
+For those who're **new** to Angular and tooling, then CLI is for you, no other reason. 
+
+For those who're already **experienced** in Angular, and love to craft-your-own, customize, eager to update Angular or tooling as soon as it's out, then starters are more suitable for you.
+
 ### Clone or download the starter?
 Simple. 
 **Clone** is only for collaborators since they need `.git` history, or you need specific branch.
@@ -6,7 +13,9 @@ Simple.
 Download from [releases](https://github.com/antonybudianto/angular-webpack-starter/releases) page is highly recommended.
 
 ### Is it production ready?
-The starter is ready for production bundling using AoT compilation, Lazy-loading, and Tree-shaking support
+The starter is ready for production bundling using AoT compilation, Lazy-loading, and Tree-shaking support.
+
+It also supports CI/CD pipeline by installing dependencies only needed during test and build.
 
 ###  Adding global CSS/JS packages
 - You can import them in `src/vendor.ts` and `src/vendor-style.ts` for CSS
