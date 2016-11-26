@@ -3,7 +3,7 @@ This starter is not created to compete with official CLI and I recommend you to 
 
 For those who're **new** to Angular and tooling, then CLI is for you, no other reason. 
 
-For those who're already **experienced** in Angular, and love to craft-your-own, customize, eager to update Angular or tooling as soon as it's out, then starters are more suitable for you.
+For those who're already **experienced** in Angular, and love to craft-your-own, customize, eager to update packages as soon as it's out, then starters are more suitable for you.
 
 ### Clone or download the starter?
 Simple. 
