@@ -25,6 +25,7 @@ import 'bootstrap/dist/css/bootstrap.css';
 import 'font-awesome/css/font-awesome.css';
 ```
 
+- If you want the package (modular/global) to be cached with DLL, add them to `src/vendor.dll.ts`
 - Consider running `npm run build:dll` to refresh [DLL](https://robertknight.github.io/posts/webpack-dll-plugins/) package
 
 ### Adding modular JS package like lodash, etc from npm
