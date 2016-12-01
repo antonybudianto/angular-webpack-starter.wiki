@@ -4,7 +4,7 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 ## News
 - I'm open for collaborators, contact me via email (antonybudianto@gmail.com) if interested
 - Latest Angular 2.2.0 is ready!
-- First RC is coming this month, get ready for faster bootup with Webpack DLL!
+- First RC is coming this month, get ready for faster bootup and rebuild with Webpack DLL!
 
 
 ## Angular 2 Information
