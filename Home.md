@@ -5,7 +5,7 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 - Looking for collaborators, contact me via email (antonybudianto@gmail.com) if interested
 - Latest Angular 2.2.1 is ready!
 - First RC is coming this month, get ready for faster bootup and rebuild with Webpack DLL!
-- Are you a Hackathon enthusiast? Checkout the new [Angular Hackathon Starter](https://github.com/antonybudianto/angular-hackathon-starter)!
+- Are you a Hackathon enthusiast? Check out the new [Angular Hackathon Starter](https://github.com/antonybudianto/angular-hackathon-starter)!
 
 
 ## Angular 2 Information
