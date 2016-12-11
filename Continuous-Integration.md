@@ -7,7 +7,7 @@ The starter supports Continuous integration and delivery pipeline by:
 1. NodeJS and npm, using [nvm](https://github.com/creationix/nvm) is recommended
 2. Git
 3. Any CI servers (Jenkins, Travis, etc)
-4. Production `.env` file
+4. Production `.env` file with `APP_ENV` is set to `production`
 
 ## Getting started
 1. Clone or pull your project repository and change directory to there
