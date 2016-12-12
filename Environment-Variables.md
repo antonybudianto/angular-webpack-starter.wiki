@@ -14,6 +14,7 @@ It works by reading your `.env` located at project root and send it to `process.
 
 ### ⭐ Advantages
 - Independently managed by each environment, resulting Scalable environment config (No file that groups every environments)
+- No env is committed to source control
 
 ### ℹ️ Getting started
 1. **Create** `.env` file or **Copy** one from `.env.example`
