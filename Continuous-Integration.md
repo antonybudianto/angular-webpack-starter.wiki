@@ -1,5 +1,4 @@
 The starter supports Continuous integration and delivery pipeline by:
-- Installing **only needed dependencies** so it's faster and efficient (it works if you bypass unit test)
 - Run linting and unit test and will fail the build if one test failed or any error thrown
 - Build the production ready artifact
 
@@ -22,6 +21,7 @@ The starter supports Continuous integration and delivery pipeline by:
    ```   
 
 4. Prune non-production packages
+   Optional step, but nice to make sure our dependencies order is right
    ```bash
    npm prune --production
    ```
@@ -35,12 +35,4 @@ The starter supports Continuous integration and delivery pipeline by:
 6. Now you can get the artifact in `dist` folder and process it further (scan, delivery, deploy and etc.)
 
 
-> - You don't need `--production` when `NODE_ENV` set to `production`
-> - If neither `--production` and `NODE_ENV = production` is specified, then npm will install all dependencies including unneeded development dependencies!
-
 ___
-
-
-## Recommendation
-- Adjust your dependencies according to your project needs, so it can boost install time during build process
-  - Moves all packages used only during development to `devDependencies`
