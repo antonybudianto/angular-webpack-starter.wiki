@@ -22,7 +22,7 @@ The starter supports Continuous integration and delivery pipeline by:
 
 4. Prune non-production packages
 
-   Optional step, but nice to make sure our dependencies order is right
+   Optional step, but nice to make sure you can still build with just `npm i --production` later
    ```bash
    npm prune --production
    ```
