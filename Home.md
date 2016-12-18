@@ -3,7 +3,8 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 
 ## News
 - Updated to latest beta ATL, even **faster** rebuild!
-- New JIT Build [Demo](http://angular-webpack-starter-jit.surge.sh/)
+- New JiT Build [Demo](http://angular-webpack-starter-jit.surge.sh/)
+  - You will notice that the bundle size is bigger than AoT build
 - 🎉 First RC is released! DLL build, improved testing, and more. Check it out [here](https://github.com/antonybudianto/angular-webpack-starter/releases/tag/2.0.0-rc.1)
 - Looking for collaborators, contact me via email (antonybudianto@gmail.com) if interested
 - Are you a Hackathon enthusiasts? Check out the new [Angular Hackathon Starter](https://github.com/antonybudianto/angular-hackathon-starter)!
