@@ -20,20 +20,13 @@ The starter supports Continuous integration and delivery pipeline by:
    npm test -- --ci
    ```   
 
-4. Prune non-production packages
-
-   Optional step, but nice to make sure you can still build with just `npm i --production` later
-   ```bash
-   npm prune --production
-   ```
-
-5. Finally run the build tasks
+4. Finally run the build tasks
    ```bash
    npm run build
    ```
    It will create the `coverage` folder and the artifact
 
-6. Now you can get the artifact in `dist` folder and process it further (scan, delivery, deploy and etc.)
+5. Now you can get the artifact in `dist` folder and process it further (scan, delivery, deploy and etc.)
 
 
 ___
