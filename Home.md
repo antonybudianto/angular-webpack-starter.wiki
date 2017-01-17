@@ -24,7 +24,7 @@ This wiki provides the basic knowledge about the starter, it's recommended to re
 |**@angular/platform-server**| [![npm version](https://badge.fury.io/js/%40angular%2Fplatform-server.svg)](https://badge.fury.io/js/%40angular%2Fplatform-server) |
 |**@angular/router**| [![npm version](https://badge.fury.io/js/%40angular%2Frouter.svg)](https://badge.fury.io/js/%40angular%2Frouter) |
 |**@angular/upgrade**| [![npm version](https://badge.fury.io/js/%40angular%2Fupgrade.svg)](https://badge.fury.io/js/%40angular%2Fupgrade) |
-|**@angular/universal**| [![npm version](https://badge.fury.io/js/%40angular%2Funiversal.svg)](https://badge.fury.io/js/%40angular%2Funiversal) |
+|**@angular/platform-node**| [![npm version](https://badge.fury.io/js/%40angular%2Fplatform-node.svg)](https://badge.fury.io/js/%40angular%2Fplatform-node) |
 |**@angular/app-shell**| [![npm version](https://badge.fury.io/js/%40angular%2Fapp-shell.svg)](https://badge.fury.io/js/%40angular%2Fapp-shell) |
 |**@angular/tsc-wrapped**| [![npm version](https://badge.fury.io/js/%40angular%2Ftsc-wrapped.svg)](https://badge.fury.io/js/%40angular%2Ftsc-wrapped) |
 |**@ngtools/webpack**| [![npm version](https://badge.fury.io/js/%40ngtools%2Fwebpack.svg)](https://badge.fury.io/js/%40ngtools%2Fwebpack) |
