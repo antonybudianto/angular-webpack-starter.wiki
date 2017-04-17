@@ -2,12 +2,11 @@
 This wiki provides the basic knowledge about the starter, it's recommended to read all of them to know the starter structure and workflow.
 
 ## News
-- Angular 4 branch is ready `git checkout a4`! (will be updated to final soon)
 - Looking for collaborators, contact me via email (antonybudianto@gmail.com) if interested
 - Are you a Hackathon enthusiasts? Check out the new [Angular Hackathon Starter](https://github.com/antonybudianto/angular-hackathon-starter)!
 
 
-## Angular 2 Information
+## Angular Information
 | | |
 |-----------------|-------------------|
 |**@angular/core**| [![npm version](https://badge.fury.io/js/%40angular%2Fcore.svg)](https://badge.fury.io/js/%40angular%2Fcore) |
